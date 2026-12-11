@@ -1291,3 +1291,44 @@ date,item_id,item,source,iata,city,country,region,temp_c,wind_kt,visibility_km,p
 2026-12-10,WSSS,Singapore Changi,openmeteo,SIN,Singapore,Singapore,Asia,25.5,3.4,0.26,1010.1
 2026-12-10,YSSY,Sydney Kingsford Smith,openmeteo,SYD,Sydney,Australia,Oceania,24.4,1.1,32.22,1014.8
 2026-12-10,ZBAA,Beijing Capital,openmeteo,PEK,Beijing,China,Asia,-10.4,1.2,15.80,1035.3
+2026-12-11,CYYZ,Toronto Pearson Intl,openmeteo,YYZ,Toronto,Canada,North America,0.9,5.6,17.80,1013.4
+2026-12-11,EDDF,Frankfurt am Main,openmeteo,FRA,Frankfurt,Germany,Europe,3.7,3.6,24.88,1018.4
+2026-12-11,EGLL,London Heathrow,openmeteo,LHR,London,United Kingdom,Europe,1.1,2.3,6.56,1023.4
+2026-12-11,EHAM,Amsterdam Schiphol,openmeteo,AMS,Amsterdam,Netherlands,Europe,7.8,5.6,41.82,1018.7
+2026-12-11,FAOR,O. R. Tambo Intl,openmeteo,JNB,Johannesburg,South Africa,Africa,18.7,1.4,31.34,1015.6
+2026-12-11,KATL,Hartsfield-Jackson Atlanta Intl,metar,ATL,Atlanta,United States,North America,8.9,4.0,16.09,1021.2
+2026-12-11,KBOS,Boston Logan Intl,metar,BOS,Boston,United States,North America,6.1,3.0,16.09,1004.0
+2026-12-11,KCLT,Charlotte Douglas Intl,metar,CLT,Charlotte,United States,North America,9.4,5.0,16.09,1019.5
+2026-12-11,KDEN,Denver Intl,metar,DEN,Denver,United States,North America,11.7,11.0,16.09,996.4
+2026-12-11,KDFW,Dallas/Fort Worth Intl,metar,DFW,Dallas-Fort Worth,United States,North America,19.4,15.0,16.09,1013.3
+2026-12-11,KDTW,Detroit Metropolitan,metar,DTW,Detroit,United States,North America,2.8,5.0,16.09,1016.3
+2026-12-11,KFLL,Fort Lauderdale-Hollywood Intl,metar,FLL,Fort Lauderdale,United States,North America,17.8,4.0,16.09,1019.4
+2026-12-11,KIAH,George Bush Intercontinental,metar,IAH,Houston,United States,North America,16.7,12.0,16.09,1019.1
+2026-12-11,KJFK,John F. Kennedy Intl,metar,JFK,New York,United States,North America,9.4,10.0,16.09,1007.5
+2026-12-11,KLAS,Harry Reid Intl,metar,LAS,Las Vegas,United States,North America,14.4,0.0,16.09,1011.6
+2026-12-11,KLAX,Los Angeles Intl,metar,LAX,Los Angeles,United States,North America,20.0,8.0,16.09,1012.0
+2026-12-11,KLGA,LaGuardia,metar,LGA,New York,United States,North America,9.4,15.0,16.09,1007.3
+2026-12-11,KMCO,Orlando Intl,metar,MCO,Orlando,United States,North America,14.0,5.0,16.09,1021.4
+2026-12-11,KMIA,Miami Intl,metar,MIA,Miami,United States,North America,19.4,7.0,16.09,1019.8
+2026-12-11,KMSP,Minneapolis-St. Paul Intl,metar,MSP,Minneapolis,United States,North America,7.2,12.0,16.09,1003.0
+2026-12-11,KORD,Chicago O'Hare Intl,metar,ORD,Chicago,United States,North America,4.4,7.0,16.09,1013.9
+2026-12-11,KPHL,Philadelphia Intl,metar,PHL,Philadelphia,United States,North America,8.9,12.0,16.09,1010.0
+2026-12-11,KPHX,Phoenix Sky Harbor Intl,metar,PHX,Phoenix,United States,North America,21.1,5.0,16.09,1009.4
+2026-12-11,KSEA,Seattle-Tacoma Intl,metar,SEA,Seattle,United States,North America,6.7,4.0,16.09,1020.6
+2026-12-11,KSFO,San Francisco Intl,metar,SFO,San Francisco,United States,North America,12.8,6.0,16.09,1021.1
+2026-12-11,KXNA,Northwest Arkansas Regional,metar,XNA,Fayetteville,United States,North America,15.0,12.0,16.09,1010.9
+2026-12-11,LEMD,Madrid Barajas,openmeteo,MAD,Madrid,Spain,Europe,5.2,2.0,36.40,1026.7
+2026-12-11,LFPG,Paris Charles de Gaulle,openmeteo,CDG,Paris,France,Europe,2.6,2.4,31.42,1024.0
+2026-12-11,LTFM,Istanbul Airport,openmeteo,IST,Istanbul,Turkey,Europe,10.2,8.5,34.52,1009.8
+2026-12-11,MMMX,Mexico City Intl,openmeteo,MEX,Mexico City,Mexico,North America,20.5,3.4,46.00,1013.1
+2026-12-11,OMDB,Dubai Intl,openmeteo,DXB,Dubai,United Arab Emirates,Middle East,20.3,1.2,28.46,1018.0
+2026-12-11,OTHH,Hamad Intl,openmeteo,DOH,Doha,Qatar,Middle East,16.2,8.4,18.38,1021.1
+2026-12-11,RJTT,Tokyo Haneda,openmeteo,HND,Tokyo,Japan,Asia,10.9,2.5,29.16,1025.2
+2026-12-11,RKSI,Seoul Incheon,openmeteo,ICN,Seoul,South Korea,Asia,0.7,11.1,24.12,1035.0
+2026-12-11,SBGR,Sao Paulo Guarulhos,openmeteo,GRU,Sao Paulo,Brazil,South America,21.5,3.8,5.52,1013.9
+2026-12-11,VHHH,Hong Kong Intl,openmeteo,HKG,Hong Kong,Hong Kong,Asia,16.8,5.5,11.56,1020.9
+2026-12-11,VIDP,Indira Gandhi Intl,openmeteo,DEL,Delhi,India,Asia,16.0,2.0,2.14,1013.2
+2026-12-11,VTBS,Suvarnabhumi,openmeteo,BKK,Bangkok,Thailand,Asia,25.8,2.0,3.60,1012.0
+2026-12-11,WSSS,Singapore Changi,openmeteo,SIN,Singapore,Singapore,Asia,25.1,1.8,4.54,1011.3
+2026-12-11,YSSY,Sydney Kingsford Smith,openmeteo,SYD,Sydney,Australia,Oceania,25.7,3.8,30.16,1015.9
+2026-12-11,ZBAA,Beijing Capital,openmeteo,PEK,Beijing,China,Asia,-7.7,1.8,14.02,1037.3
