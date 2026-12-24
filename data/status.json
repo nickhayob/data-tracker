@@ -1,11 +1,9 @@
 {
-  "run_time": "2026-12-23T13:39:20Z",
+  "run_time": "2026-12-24T13:44:55Z",
   "first_run_date": "2026-11-09",
-  "days_with_success": 44,
+  "days_with_success": 45,
   "items": 41,
-  "new_today": [
-    "KDFW"
-  ],
+  "new_today": [],
   "gone_today": [],
   "sources": [
     {
